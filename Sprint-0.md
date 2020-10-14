@@ -19,7 +19,7 @@ Podem ser acompanhadas [aqui](https://github.com/track-cooler/app_track_cooler/m
 * [#3 - Diagrama de pacotes](https://github.com/track-cooler/app_track_cooler/issues/3)
 * [#4 - Diagrama de sequência](https://github.com/track-cooler/app_track_cooler/issues/4)
 
-### Histórias invalidadas
+### História retirada do backlog
 * [#1 - Diagrama de classes](https://github.com/track-cooler/app_track_cooler/issues/1)
 
 # Retrospectiva da Sprint
